@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="675" viewBox="0 0 900 675" role="img" aria-label="Commerce website mockup artwork">
+  <rect width="900" height="675" fill="#fffdf9"/>
+  <rect x="110" y="95" width="680" height="485" rx="18" fill="#252525"/>
+  <rect x="150" y="140" width="600" height="58" rx="8" fill="#f6f3ee"/>
+  <rect x="150" y="240" width="170" height="250" rx="8" fill="#f0b35b"/>
+  <rect x="365" y="240" width="170" height="250" rx="8" fill="#d7d0c5"/>
+  <rect x="580" y="240" width="170" height="250" rx="8" fill="#8a3f2c"/>
+  <rect x="170" y="520" width="280" height="24" fill="#f6f3ee"/>
+</svg>

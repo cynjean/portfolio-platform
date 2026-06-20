@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="675" viewBox="0 0 900 675" role="img" aria-label="Campaign landing page artwork">
+  <rect width="900" height="675" fill="#d7d0c5"/>
+  <path d="M0 460 C170 370 290 540 455 445 C610 355 730 430 900 330 L900 675 L0 675 Z" fill="#8a3f2c"/>
+  <path d="M0 525 C165 470 310 620 480 530 C650 440 750 530 900 440 L900 675 L0 675 Z" fill="#252525"/>
+  <circle cx="675" cy="170" r="92" fill="#f0b35b"/>
+  <rect x="105" y="115" width="300" height="38" fill="#252525"/>
+  <rect x="105" y="180" width="430" height="24" fill="#5a554f"/>
+  <rect x="105" y="230" width="250" height="24" fill="#5a554f"/>
+</svg>
